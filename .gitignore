@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# next.js
+.next/
+out/
+build/
+
+# environment variables
+.env*
+!.env.example
+
+# logs & misc
+*.log*
+.DS_Store
